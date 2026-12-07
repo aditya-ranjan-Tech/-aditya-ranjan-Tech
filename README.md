@@ -20,7 +20,7 @@ I enjoy turning ideas into working prototypes by combining microcontrollers, sen
 - **Smart Ration Dispenser** – Automated dispensing system with RFID authentication and sensor integration.
 - **6-Axis Robotic Arm** – ESP32-based robotic arm with hand-gesture control.
 - **Quadcopter Drone** – Custom-built drone using flight controller and brushless motors.
-- **Smart Butterfly** – Wearable interactive prototype using ESP8266.
+- **Smart Butterfly Clip** – Wearable interactive prototype using ESP8266.
 
 ## 💻 Technologies & Tools
 
